@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ting Ting</string>
+    <string name="notification_listener_label">Ting Ting</string>
+    <string name="monitor_channel_name">Trạng thái loa báo tiền</string>
+    <string name="monitor_channel_description">Giữ ứng dụng hoạt động để đọc thông báo</string>
+</resources>
