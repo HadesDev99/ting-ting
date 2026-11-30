@@ -51,3 +51,10 @@ Sau đó chạy:
 ```bash
 ./gradlew assembleRelease
 ```
+
+---
+
+## Bản quyền (License)
+
+Copyright © 2026 HadesDev99. **All Rights Reserved** — xem chi tiết tại [LICENSE](./LICENSE).
+Bạn có thể xem mã nguồn hoặc tải file APK chính thức tại [Releases](https://github.com/HadesDev99/ting-ting/releases) để sử dụng cá nhân/tại quán; nghiêm cấm sao chép, chỉnh sửa hoặc phát hành/thương mại hóa lại khi chưa có sự đồng ý bằng văn bản của tác giả.
