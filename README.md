@@ -31,13 +31,13 @@
 
 ## Build từ mã nguồn
 
-Yêu cầu: **JDK 17** và **Android SDK 34** (`compileSdk = 34`, `minSdk = 26`).
+Yêu cầu: **JDK 17** và **Android SDK 35** (`compileSdk = 35`, `targetSdk = 35`, `minSdk = 26`).
 
 ```bash
 ./gradlew testDebugUnitTest assembleDebug
 ```
 
-Để ký số bản Release minify R8 cục bộ, tạo file `keystore.properties` ở thư mục gốc (không commit lên Git):
+Để ký số bản Release minify R8 (`.apk` + `.aab`) cục bộ, tạo file `keystore.properties` ở thư mục gốc (không commit lên Git):
 
 ```properties
 storeFile=keystore/tingting-release.jks
@@ -49,10 +49,15 @@ keyPassword=YOUR_PASSWORD
 Sau đó chạy:
 
 ```bash
-./gradlew assembleRelease
+./gradlew assembleRelease bundleRelease
 ```
 
 ---
+
+## Quyền riêng tư & Google Play
+
+- **Chính sách quyền riêng tư (Privacy Policy):** https://hadesdev99.github.io/ting-ting/privacy-policy.html
+- **Hướng dẫn khai báo Google Play Console:** xem [docs/PLAY_STORE_CHECKLIST.md](./docs/PLAY_STORE_CHECKLIST.md)
 
 ## Bản quyền (License)
 

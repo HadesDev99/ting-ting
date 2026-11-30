@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chính sách quyền riêng tư — Ting Ting</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --blue: #2563eb;
+      --blue-bg: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090d16;
+        --card: #111827;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --blue: #60a5fa;
+        --blue-bg: #172554;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: var(--blue-bg);
+      color: var(--blue);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Ting Ting • Privacy Policy</span>
+    <h1>Chính sách quyền riêng tư / Privacy Policy</h1>
+    <p class="muted">Cập nhật lần cuối / Last updated: 2026-11-30 • Nhà phát triển / Developer: HadesDev99</p>
+
+    <h2>1. Tiếng Việt — Tóm tắt cam kết</h2>
+    <p><strong>Ting Ting</strong> là ứng dụng hỗ trợ chủ quán đọc to số tiền chuyển khoản ngay tại quầy. Toàn bộ quá trình đọc thông báo, nhận diện số tiền, phát âm thanh và lưu lịch sử giao dịch được xử lý <strong>100% cục bộ (offline) ngay trên điện thoại của bạn</strong>.</p>
+    <ul>
+      <li><strong>Không thu thập hay gửi dữ liệu ra ngoài:</strong> Ứng dụng không có máy chủ (backend), không gửi nội dung thông báo ngân hàng, SMS, số tiền hay bất kỳ thông tin cá nhân nào lên internet hoặc bên thứ ba.</li>
+      <li><strong>Không quảng cáo, không SDK theo dõi:</strong> Ứng dụng không tích hợp SDK quảng cáo hay phân tích hành vi người dùng.</li>
+      <li><strong>Ứng dụng do bạn chủ động chọn (Opt-in):</strong> Ting Ting mặc định không đọc bất kỳ ứng dụng nào cho đến khi bạn tự chọn ngân hàng, ví điện tử hoặc ứng dụng cụ thể trong phần Cài đặt.</li>
+      <li><strong>Bảo vệ mã OTP:</strong> Bộ lọc tích hợp tự động bỏ qua các thông báo chứa mã xác thực OTP / mã bảo mật.</li>
+      <li><strong>Dữ liệu lưu trên máy &amp; Sao lưu:</strong> Lịch sử giao dịch (Room Database) và tùy chọn (DataStore) chỉ lưu trong bộ nhớ riêng tư của ứng dụng (đã tắt sao lưu đám mây <code>allowBackup="false"</code>). Bạn có thể xóa từng giao dịch, xóa toàn bộ lịch sử bất kỳ lúc nào hoặc gỡ cài đặt ứng dụng để xóa sạch dữ liệu.</li>
+    </ul>
+
+    <h3>Mục đích các quyền hệ thống</h3>
+    <ul>
+      <li><code>BIND_NOTIFICATION_LISTENER_SERVICE</code>: Đọc nội dung thông báo từ đúng các ứng dụng ngân hàng/ví bạn đã chọn để trích xuất số tiền và đọc ra loa.</li>
+      <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code> &amp; <code>POST_NOTIFICATIONS</code>: Giữ dịch vụ lắng nghe hoạt động ổn định trong giờ bán hàng và hiển thị nút Tạm tắt / Bật lại nhanh trên thanh thông báo.</li>
+      <li><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code> &amp; <code>WAKE_LOCK</code>: Ngăn hệ điều hành tắt dịch vụ khi chạy nền lâu dài và đánh thức ngắn CPU để đọc báo tiền kịp thời khi tắt màn hình.</li>
+    </ul>
+
+    <h2>2. English — Privacy Policy</h2>
+    <p><strong>Ting Ting</strong> announces incoming bank and e-wallet transfer notifications aloud on your device. All notification parsing, text-to-speech playback, and transaction history storage run <strong>100% locally on your device</strong>.</p>
+    <ul>
+      <li><strong>No data collection or sharing:</strong> Ting Ting does not operate external servers and never collects, transmits, sells, or shares notification content, financial details, device identifiers, or personal data with the developer or any third party.</li>
+      <li><strong>No ads or tracking SDKs:</strong> The app contains zero advertising or third-party analytics SDKs.</li>
+      <li><strong>Strict user opt-in:</strong> No app notifications are processed until you explicitly enable specific banking, e-wallet, or messaging apps inside Settings. OTP and security code notifications are filtered out automatically by default.</li>
+      <li><strong>On-device storage &amp; deletion:</strong> Preferences and local history reside strictly inside private app storage with cloud backup disabled (<code>android:allowBackup="false"</code> and <code>data-extraction-rules</code> excluding all backup domains). You may clear history inside the app or uninstall the app at any time to erase all local data.</li>
+      <li><strong>Permissions transparency:</strong>
+        <ul>
+          <li><code>BIND_NOTIFICATION_LISTENER_SERVICE</code>: Required to read notifications exclusively from user-selected payment apps for real-time voice announcement.</li>
+          <li><code>FOREGROUND_SERVICE_SPECIAL_USE</code> &amp; <code>POST_NOTIFICATIONS</code>: Required to maintain continuous payment monitoring and provide quick pause/resume notification controls.</li>
+          <li><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code> &amp; <code>WAKE_LOCK</code>: Used solely when opted in by the user to prevent missed payment alerts when the screen is off.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>3. Liên hệ / Contact</h2>
+    <p>Mọi thắc mắc về quyền riêng tư hoặc hỗ trợ kỹ thuật, vui lòng liên hệ qua GitHub Issues:<br />
+      <a href="https://github.com/HadesDev99/ting-ting/issues">https://github.com/HadesDev99/ting-ting/issues</a>
+    </p>
+  </main>
+</body>
+</html>
